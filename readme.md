@@ -1,0 +1,1 @@
+so in this project of mine i have created an verticle tab bar
